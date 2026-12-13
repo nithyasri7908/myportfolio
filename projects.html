@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects — Nithyasri M Portfolio</title>
+    <meta
+      name="description"
+      content="Smart Medicine Reminder and Dispensing System — Embedded Systems and IoT project built by Nithyasri M using a microcontroller, RTC module, and servo motor."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://example.com/projects.html" />
+
+    <!-- OpenGraph & Twitter Metadata -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Projects — Nithyasri M Portfolio" />
+    <meta
+      property="og:description"
+      content="Smart Medicine Reminder and Dispensing System — Embedded Systems and IoT project by Nithyasri M."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Projects — Nithyasri M Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Smart Medicine Reminder and Dispensing System — Embedded Systems and IoT project by Nithyasri M."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      try {
+        var savedTheme = localStorage.getItem("portfolio-theme");
+        if (savedTheme === "light" || savedTheme === "dark") {
+          document.documentElement.setAttribute("data-theme", savedTheme);
+        }
+      } catch (_err) {}
+    </script>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand-wordmark">Nithyasri M</a>
+
+        <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="skills.html" class="nav-link">Skills</a></li>
+            <li><a href="projects.html" class="nav-link" aria-current="page">Projects</a></li>
+            <li><a href="hackathons.html" class="nav-link">Hackathons</a></li>
+            <li><a href="certifications.html" class="nav-link">Certifications</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            id="theme-toggle"
+            type="button"
+            class="theme-toggle"
+            aria-pressed="false"
+            aria-label="Switch to light theme"
+          >
+            <span class="theme-label">Light Mode</span>
+          </button>
+
+          <button
+            id="menu-toggle"
+            type="button"
+            class="menu-toggle"
+            aria-expanded="false"
+            aria-controls="primary-nav"
+            aria-label="Toggle navigation menu"
+          >
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <section class="page-header" aria-labelledby="projects-heading">
+        <div class="container">
+          <span class="section-kicker">Embedded Systems &amp; IoT</span>
+          <h1 id="projects-heading">Projects</h1>
+          <p class="lead-text">
+            Hands-on hardware and embedded systems engineering work focused on practical,
+            user-centered automation.
+          </p>
+        </div>
+      </section>
+
+      <!-- Featured Project Showcase Card -->
+      <section class="section" aria-labelledby="featured-project-heading">
+        <div class="container">
+          <article class="project-showcase reveal">
+            <div class="project-showcase-media">
+              <img
+                src="images/project-medicine-dispenser.jpg"
+                alt="Smart Medicine Reminder and Dispensing System prototype with microcontroller, LCD display, RTC module, buzzer, and servo motor pill dispenser"
+                width="800"
+                height="600"
+              />
+            </div>
+
+            <div class="project-showcase-body">
+              <div class="meta-line">
+                <span>Embedded Systems / IoT Project</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>Microcontroller</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>RTC Module</span>
+                <span class="meta-sep" aria-hidden="true">·</span>
+                <span>Servo Motor</span>
+              </div>
+
+              <h2 id="featured-project-heading">
+                Smart Medicine Reminder and Dispensing System
+              </h2>
+
+              <p>
+                Developed an embedded system that reminds users to take medicines on time using
+                buzzer and display alerts.
+              </p>
+
+              <h3>Key Features</h3>
+              <ul class="feature-list">
+                <li>Automatically dispenses the correct dose at the scheduled time.</li>
+                <li>Uses a microcontroller with an RTC module for accurate scheduling.</li>
+                <li>Uses a servo motor mechanism for dispensing.</li>
+                <li>Aims to improve medication adherence and reduce the risk of missed or wrong doses.</li>
+              </ul>
+
+              <div>
+                <button
+                  type="button"
+                  class="btn btn-primary"
+                  data-open-project-modal
+                  aria-haspopup="dialog"
+                >
+                  View Project Details
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Dedicated Project Details Section -->
+      <section class="section section-divider" aria-labelledby="project-details-heading">
+        <div class="container">
+          <span class="section-kicker">System Breakdown</span>
+          <h2 id="project-details-heading">Project Details</h2>
+
+          <div class="grid-3 mt-24">
+            <article class="card reveal">
+              <h3>Timekeeping &amp; Scheduling</h3>
+              <p class="mb-0">
+                Pairs a microcontroller with a Real-Time Clock (RTC) module so scheduled dosage
+                times remain accurate without manual resetting.
+              </p>
+            </article>
+
+            <article class="card reveal">
+              <h3>Alerts &amp; Actuation</h3>
+              <p class="mb-0">
+                Triggers visual display alerts alongside an audible buzzer reminder while driving a
+                servo motor mechanism to dispense the right dose.
+              </p>
+            </article>
+
+            <article class="card reveal">
+              <h3>Problem Addressed</h3>
+              <p class="mb-0">
+                Designed to support consistent medication adherence and help reduce the risk of
+                missed or incorrect doses.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Supplementary Aside -->
+      <div class="section-tight section-divider">
+        <div class="container">
+          <aside class="aside-panel" aria-labelledby="projects-aside-heading">
+            <h2 id="projects-aside-heading">Technologies Used</h2>
+            <p>
+              <strong>Category:</strong> Embedded Systems / IoT Project
+            </p>
+            <p class="mb-0">
+              <strong>Core Components:</strong> Microcontroller, RTC Module, Servo Motor Mechanism,
+              Buzzer, and Display Module.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <!-- Accessible Project Modal -->
+    <dialog
+      id="project-modal"
+      class="project-modal"
+      aria-labelledby="modal-project-title"
+      aria-describedby="modal-project-summary"
+    >
+      <div class="modal-header">
+        <div>
+          <span class="section-kicker mb-4">Embedded Systems / IoT Project</span>
+          <h2 id="modal-project-title" class="mb-0">
+            Smart Medicine Reminder and Dispensing System
+          </h2>
+        </div>
+        <button
+          id="modal-close-btn"
+          type="button"
+          class="modal-close"
+          aria-label="Close project details dialog"
+        >
+          &times;
+        </button>
+      </div>
+      <div class="modal-body">
+        <img
+          class="modal-image"
+          src="images/project-medicine-dispenser.jpg"
+          alt="Smart Medicine Reminder and Dispensing System embedded prototype"
+          width="800"
+          height="500"
+        />
+        <h3>Project Overview</h3>
+        <p id="modal-project-summary">
+          Developed an embedded system that reminds users to take medicines on time using buzzer and
+          display alerts.
+        </p>
+        <h3>Implemented Features</h3>
+        <ul class="feature-list mb-0">
+          <li>Automatically dispenses the correct dose at the scheduled time.</li>
+          <li>Uses a microcontroller with an RTC module for accurate scheduling.</li>
+          <li>Uses a servo motor mechanism for dispensing.</li>
+          <li>Aims to improve medication adherence and reduce the risk of missed or wrong doses.</li>
+        </ul>
+      </div>
+    </dialog>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <p class="footer-brand">Nithyasri M</p>
+          <p class="footer-note">
+            &copy; <span id="current-year">2026</span> Nithyasri M. Built with semantic HTML5, CSS3,
+            and Vanilla JavaScript.
+          </p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="index.html" class="footer-link">Home</a>
+          <a href="about.html" class="footer-link">About</a>
+          <a href="skills.html" class="footer-link">Skills</a>
+          <a href="projects.html" class="footer-link">Projects</a>
+          <a href="hackathons.html" class="footer-link">Hackathons</a>
+          <a href="certifications.html" class="footer-link">Certifications</a>
+          <a href="contact.html" class="footer-link">Contact</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

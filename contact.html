@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact — Nithyasri M Portfolio</title>
+    <meta
+      name="description"
+      content="Contact Nithyasri M, Electronics and Communication Engineering student at VSB Engineering College, Karur, via accessible inquiry form or LinkedIn and GitHub."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://example.com/contact.html" />
+
+    <!-- OpenGraph & Twitter Metadata -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Contact — Nithyasri M Portfolio" />
+    <meta
+      property="og:description"
+      content="Contact Nithyasri M for ECE internship opportunities and engineering collaboration."
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Contact — Nithyasri M Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Contact Nithyasri M for ECE internship opportunities and engineering collaboration."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      try {
+        var savedTheme = localStorage.getItem("portfolio-theme");
+        if (savedTheme === "light" || savedTheme === "dark") {
+          document.documentElement.setAttribute("data-theme", savedTheme);
+        }
+      } catch (_err) {}
+    </script>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand-wordmark">Nithyasri M</a>
+
+        <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="skills.html" class="nav-link">Skills</a></li>
+            <li><a href="projects.html" class="nav-link">Projects</a></li>
+            <li><a href="hackathons.html" class="nav-link">Hackathons</a></li>
+            <li><a href="certifications.html" class="nav-link">Certifications</a></li>
+            <li><a href="contact.html" class="nav-link" aria-current="page">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            id="theme-toggle"
+            type="button"
+            class="theme-toggle"
+            aria-pressed="false"
+            aria-label="Switch to light theme"
+          >
+            <span class="theme-label">Light Mode</span>
+          </button>
+
+          <button
+            id="menu-toggle"
+            type="button"
+            class="menu-toggle"
+            aria-expanded="false"
+            aria-controls="primary-nav"
+            aria-label="Toggle navigation menu"
+          >
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <section class="page-header" aria-labelledby="contact-heading">
+        <div class="container">
+          <span class="section-kicker">Connect &amp; Inquiries</span>
+          <h1 id="contact-heading">Contact Me</h1>
+          <p class="lead-text">
+            Reach out regarding internship opportunities, embedded systems projects, or academic
+            collaboration using the accessible form or professional links below.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="form-section-heading">
+        <div class="container contact-layout">
+          <!-- Screen-Reader Friendly Contact Form -->
+          <article class="form-card">
+            <h2 id="form-section-heading">Send a Message</h2>
+            <p>
+              Fields marked with <span aria-hidden="true">*</span>
+              <span class="sr-only">an asterisk</span> are required.
+            </p>
+
+            <form id="contact-form" novalidate>
+              <div class="form-field">
+                <label for="contact-name" class="form-label">
+                  Full Name<span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <input
+                  id="contact-name"
+                  name="name"
+                  type="text"
+                  class="form-input"
+                  autocomplete="name"
+                  placeholder="Enter your full name"
+                  required
+                  aria-required="true"
+                  aria-describedby="name-error"
+                />
+                <p id="name-error" class="field-error" aria-live="polite"></p>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-email" class="form-label">
+                  Email Address<span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <input
+                  id="contact-email"
+                  name="email"
+                  type="email"
+                  class="form-input"
+                  autocomplete="email"
+                  placeholder="you@example.com"
+                  required
+                  aria-required="true"
+                  aria-describedby="email-error"
+                />
+                <p id="email-error" class="field-error" aria-live="polite"></p>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-subject" class="form-label">
+                  Subject<span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <input
+                  id="contact-subject"
+                  name="subject"
+                  type="text"
+                  class="form-input"
+                  placeholder="e.g., ECE Internship Inquiry"
+                  required
+                  aria-required="true"
+                  aria-describedby="subject-error"
+                />
+                <p id="subject-error" class="field-error" aria-live="polite"></p>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-message" class="form-label">
+                  Message<span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  class="form-textarea"
+                  placeholder="Write your message here..."
+                  required
+                  aria-required="true"
+                  aria-describedby="message-error"
+                ></textarea>
+                <p id="message-error" class="field-error" aria-live="polite"></p>
+              </div>
+
+              <button type="submit" class="btn btn-primary">Validate &amp; Prepare Message</button>
+
+              <!-- Accessible Live Status Notice (Honest Non-Backend Feedback) -->
+              <div id="form-status" class="form-status" role="alert" aria-live="assertive" hidden></div>
+            </form>
+          </article>
+
+          <!-- Professional Profiles Aside (No Private Phone/Address Exposed) -->
+          <aside class="aside-panel" aria-labelledby="profiles-heading">
+            <h2 id="profiles-heading">Professional Profiles</h2>
+            <p>
+              Connect with me through my professional developer and engineering profiles. For
+              privacy, personal phone numbers and private contact information are not published
+              here.
+            </p>
+
+            <!-- Update href values below with your exact LinkedIn and GitHub profile URLs -->
+            <ul class="social-list">
+              <li>
+                <a
+                  href="https://www.linkedin.com/"
+                  class="social-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="LinkedIn profile of Nithyasri M (opens in a new tab)"
+                >
+                  <span>LinkedIn</span>
+                  <span aria-hidden="true">&nearr;</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://github.com/"
+                  class="social-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="GitHub profile of Nithyasri M (opens in a new tab)"
+                >
+                  <span>GitHub</span>
+                  <span aria-hidden="true">&nearr;</span>
+                </a>
+              </li>
+            </ul>
+
+            <div class="mt-24">
+              <h3>Academic Institution</h3>
+              <p class="mb-0">
+                VSB Engineering College, Karur<br />
+                Bachelor of Engineering (ECE) · 2025–2029
+              </p>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <p class="footer-brand">Nithyasri M</p>
+          <p class="footer-note">
+            &copy; <span id="current-year">2026</span> Nithyasri M. Built with semantic HTML5, CSS3,
+            and Vanilla JavaScript.
+          </p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="index.html" class="footer-link">Home</a>
+          <a href="about.html" class="footer-link">About</a>
+          <a href="skills.html" class="footer-link">Skills</a>
+          <a href="projects.html" class="footer-link">Projects</a>
+          <a href="hackathons.html" class="footer-link">Hackathons</a>
+          <a href="certifications.html" class="footer-link">Certifications</a>
+          <a href="contact.html" class="footer-link">Contact</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,46 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >> endobj
+4 0 obj << /Length 1884 >> stream
+BT
+/F1 18 Tf 50 745 Td (NITHYASRI M) Tj
+/F2 11 Tf 0 -20 Td (Electronics and Communication Engineering Student | VSB Engineering College, Karur) Tj
+0 -15 Td (Bachelor of Engineering \(ECE\) | 2025 - 2029 | Sem 1 CGPA: 9.10 | Sem 2 CGPA: 8.86) Tj
+/F1 12.5 Tf 0 -30 Td (PROFESSIONAL SUMMARY) Tj
+/F2 10.2 Tf 0 -16 Td (Electronics and Communication Engineering student with a strong interest in Embedded Systems,) Tj
+0 -14 Td (IoT and Hardware. Hands-on project experience and participation in 24-hour hackathons, eager to) Tj
+0 -14 Td (apply technical skills and learn through real-world engineering work.) Tj
+/F1 12.5 Tf 0 -28 Td (TECHNICAL SKILLS) Tj
+/F2 10.2 Tf 0 -16 Td (Programming Languages: Python, Java, C++, C) Tj
+0 -14 Td (Core Technical Skills: Embedded Systems, Internet of Things \(IoT\), Hardware) Tj
+/F1 12.5 Tf 0 -28 Td (PROJECT) Tj
+/F2 10.2 Tf 0 -16 Td (Smart Medicine Reminder and Dispensing System \(Embedded Systems / IoT Project\)) Tj
+0 -14 Td (- Reminds users to take medicines on time using buzzer and display alerts.) Tj
+0 -14 Td (- Automatically dispenses the correct dose at the scheduled time via microcontroller and RTC module.) Tj
+0 -14 Td (- Uses a servo motor mechanism to improve medication adherence and reduce missed/wrong doses.) Tj
+/F1 12.5 Tf 0 -28 Td (HACKATHON PARTICIPATION) Tj
+/F2 10.2 Tf 0 -16 Td (1. HackHere Nexora - 24 Hour Hackathon | SNS Innovation Hub, Coimbatore | 22-23 August 2026) Tj
+0 -14 Td (2. Hack the Horizon 2.0 \(HackFusion 2.0\) | KPR College | 24-Hour Hackathon | 24-25 Sept 2026) Tj
+/F1 12.5 Tf 0 -28 Td (CERTIFICATIONS AND ACHIEVEMENTS) Tj
+/F2 10.2 Tf 0 -16 Td (- Infosys Springboard Certification) Tj
+0 -14 Td (- Sunbird ED - Datastack Foundation Certification) Tj
+0 -14 Td (- HackHere Nexora 24-Hour Hackathon Participation Certificate) Tj
+0 -14 Td (- Hack the Horizon 2.0 24-Hour Hackathon Participation Certificate) Tj
+ET
+endstream endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+6 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002187 00000 n 
+0000002262 00000 n 
+trailer << /Size 7 /Root 1 0 R >>
+startxref
+2332
+%%EOF

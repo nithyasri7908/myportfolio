@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nithyasri M — ECE Student Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Nithyasri M, ECE student at VSB Engineering College, Karur focusing on Embedded Systems, IoT, and Hardware."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://example.com/index.html" />
+
+    <!-- OpenGraph & Twitter Metadata -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Nithyasri M — ECE Student Portfolio" />
+    <meta
+      property="og:description"
+      content="Portfolio of Nithyasri M, Electronics and Communication Engineering (ECE) student focusing on Embedded Systems, IoT, and Hardware."
+    />
+    <meta property="og:site_name" content="Nithyasri M Portfolio" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Nithyasri M — ECE Student Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Portfolio of Nithyasri M, Electronics and Communication Engineering (ECE) student focusing on Embedded Systems, IoT, and Hardware."
+    />
+
+    <!-- Structured Data (Schema.org Person) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Nithyasri M",
+        "jobTitle": "Electronics and Communication Engineering Student",
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "VSB Engineering College, Karur"
+        },
+        "url": "https://example.com/index.html"
+      }
+    </script>
+
+    <!-- Google Fonts: Outfit (Display), Plus Jakarta Sans (Body), JetBrains Mono (Dates/Metrics) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Apply saved theme before paint to avoid visual flash -->
+    <script>
+      try {
+        var savedTheme = localStorage.getItem("portfolio-theme");
+        if (savedTheme === "light" || savedTheme === "dark") {
+          document.documentElement.setAttribute("data-theme", savedTheme);
+        }
+      } catch (_err) {}
+    </script>
+
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Site Header: Consistent Three-Zone Navigation -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="brand-wordmark">Nithyasri M</a>
+
+        <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a href="index.html" class="nav-link" aria-current="page">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="skills.html" class="nav-link">Skills</a></li>
+            <li><a href="projects.html" class="nav-link">Projects</a></li>
+            <li><a href="hackathons.html" class="nav-link">Hackathons</a></li>
+            <li><a href="certifications.html" class="nav-link">Certifications</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            id="theme-toggle"
+            type="button"
+            class="theme-toggle"
+            aria-pressed="false"
+            aria-label="Switch to light theme"
+          >
+            <span class="theme-label">Light Mode</span>
+          </button>
+
+          <button
+            id="menu-toggle"
+            type="button"
+            class="menu-toggle"
+            aria-expanded="false"
+            aria-controls="primary-nav"
+            aria-label="Toggle navigation menu"
+          >
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <!-- Hero Split Section -->
+      <section class="hero-section" aria-labelledby="hero-heading">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-content">
+              <span class="section-kicker">VSB Engineering College, Karur · B.E. ECE (2025–2029)</span>
+              <h1 id="hero-heading">Nithyasri M</h1>
+              <p class="hero-headline">ECE Student · Electronics &amp; Communication Engineering</p>
+              <p class="lead-text">
+                I am an Electronics and Communication Engineering student with a strong interest in
+                Embedded Systems, IoT, and Hardware. With hands-on project experience and
+                participation in 24-hour hackathons, I am eager to apply my technical skills and
+                learn through real-world engineering work.
+              </p>
+
+              <div class="btn-group">
+                <a href="projects.html" class="btn btn-primary">
+                  Explore Projects
+                  <svg
+                    class="btn-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                  </svg>
+                </a>
+
+                <a href="about.html" class="btn btn-secondary">About Me</a>
+
+                <a href="contact.html" class="btn btn-secondary">Contact Me</a>
+
+                <a
+                  href="files/Nithyasri_M_Resume.pdf"
+                  download="Nithyasri_M_Resume.pdf"
+                  class="btn btn-secondary"
+                >
+                  Download Resume<span class="sr-only"> (PDF)</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="hero-media">
+              <figure class="profile-frame m-0">
+                <div class="profile-photo-wrap">
+                  <img
+                    src="/assets/aistudio/image_75a40284.png"
+                    alt="Portrait of Nithyasri M, Electronics and Communication Engineering student"
+                    class="profile-photo"
+                    width="800"
+                    height="1000"
+                  />
+                </div>
+                <figcaption class="profile-caption">
+                  <span>Nithyasri M</span>
+                  <span class="tabular-num">B.E. (ECE) · 2025–2029</span>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <!-- Academic Highlights Row (Strictly from Resume) -->
+          <div class="metrics-strip" aria-label="Academic and experience highlights">
+            <div class="metric-item">
+              <span class="metric-value tabular-num">9.10</span>
+              <span class="metric-label">Semester 1 CGPA</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value tabular-num">8.86</span>
+              <span class="metric-label">Semester 2 CGPA</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">Embedded &amp; IoT</span>
+              <span class="metric-label">Core Engineering Focus</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value tabular-num">2 Events</span>
+              <span class="metric-label">24-Hour Hackathon Participation</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Portfolio Highlights Section -->
+      <section class="section section-divider" aria-labelledby="highlights-heading">
+        <div class="container">
+          <span class="section-kicker">Portfolio Overview</span>
+          <h2 id="highlights-heading">Explore My Engineering Work</h2>
+          <p>
+            Navigate directly to my programming and hardware skills, embedded systems project,
+            24-hour hackathon experiences, and verified certifications.
+          </p>
+
+          <div class="grid-3 mt-24">
+            <article class="card reveal">
+              <h3>Embedded Systems &amp; IoT Project</h3>
+              <p>
+                Built the Smart Medicine Reminder and Dispensing System using a microcontroller, RTC
+                module, servo motor mechanism, buzzer, and display alerts.
+              </p>
+              <a href="projects.html" class="card-link">View project details</a>
+            </article>
+
+            <article class="card reveal">
+              <h3>24-Hour Hackathons</h3>
+              <p>
+                Participated in HackHere Nexora at SNS Innovation Hub, Coimbatore and Hack the
+                Horizon 2.0 (HackFusion 2.0) at KPR College.
+              </p>
+              <a href="hackathons.html" class="card-link">View hackathon timeline</a>
+            </article>
+
+            <article class="card reveal">
+              <h3>Technical Skills &amp; Certifications</h3>
+              <p>
+                Programming in Python, Java, C++, and C alongside Embedded Systems, IoT, Hardware,
+                and foundational industry certifications.
+              </p>
+              <a href="certifications.html" class="card-link">View certifications</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Internship & Collaboration Aside -->
+      <div class="section-tight section-divider">
+        <div class="container">
+          <aside class="aside-panel" aria-labelledby="aside-heading">
+            <h2 id="aside-heading">Open to Internship &amp; Real-World Engineering Learning</h2>
+            <p class="mb-0">
+              Looking to apply my foundations in Embedded Systems, IoT, Hardware, and software
+              programming through internship opportunities and practical engineering projects.
+            </p>
+            <div class="btn-group mt-16">
+              <a href="contact.html" class="btn btn-primary">Contact Me</a>
+              <a href="skills.html" class="btn btn-secondary">View Technical Skills</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <p class="footer-brand">Nithyasri M</p>
+          <p class="footer-note">
+            &copy; <span id="current-year">2026</span> Nithyasri M. Built with semantic HTML5, CSS3,
+            and Vanilla JavaScript.
+          </p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="index.html" class="footer-link">Home</a>
+          <a href="about.html" class="footer-link">About</a>
+          <a href="skills.html" class="footer-link">Skills</a>
+          <a href="projects.html" class="footer-link">Projects</a>
+          <a href="hackathons.html" class="footer-link">Hackathons</a>
+          <a href="certifications.html" class="footer-link">Certifications</a>
+          <a href="contact.html" class="footer-link">Contact</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
