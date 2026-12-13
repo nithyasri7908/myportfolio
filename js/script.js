@@ -3,7 +3,7 @@
  * Technologies: Vanilla JavaScript (ES6+), Zero External Frameworks
  * Features:
  *   1. Persistent Dark / Light Theme Toggle (Navy Dark <-> Crisp White Light)
- *   2. Accessible Responsive Navigation Drawer (1020px breakpoint + Escape & outside click)
+ *   2. Accessible Responsive Navigation Drawer (1024px desktop breakpoint + Escape & outside click)
  *   3. Progressive Reveal Animations (respects prefers-reduced-motion)
  *   4. Accessible Project Details Modal (<dialog> with focus restoration)
  *   5. Client-Side Certificate Image Previewer (for adding certificate photos later)
@@ -77,7 +77,7 @@
   // -------------------------------------------------------------------------
   const menuToggleBtn = document.getElementById("menu-toggle");
   const primaryNav = document.getElementById("primary-nav");
-  const mobileMediaQuery = window.matchMedia("(max-width: 1020px)");
+  const mobileMediaQuery = window.matchMedia("(max-width: 1023px)");
 
   function syncNavVisibility() {
     if (!menuToggleBtn || !primaryNav) return;
